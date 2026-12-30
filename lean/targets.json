@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8cd37278bea762200e8aca79caea6fcf5f9cf48dc70ed5e06c8c2e3032f3ca0b",
-      "source": {
-        "revision": "81943f9c64fbd6ecbf2441dee4138105a84f0989",
-        "path": "README.md",
-        "sha256": "b41310e91c79a5e09ab31642fee40785a0faa3bef534b93d2fc85f0c9b560155",
-        "authors": [
-          "R. Klein",
-          "J. Schönheim"
-        ],
-        "locator": "Open Problem Garden 46533, discussion paragraph two, complete graph example",
-        "prior_credit": "R. Klein and J. Schönheim explicitly give the complete graph on five vertices as an example in their 1995 paper. The Garden uses it to show sharpness. The degeneracy definition follows @ishaanzee."
-      },
       "reading": {
         "en": {
           "statement": "The complete graph on five vertices is the union of a forest and a $2$-degenerate graph.",
@@ -36,7 +23,44 @@
           "title": "把五阶完全图表示成森林和二退化图的并",
           "value": "这个例子说明为什么不能再降低猜想中的颜色数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The two graphs may share edges. Their union must contain all ten edges.",
+        "correspondence": {
+          "conclusion": "Two graphs with the prescribed degeneracies have complete union.",
+          "correspondence": "The top simple graph on Fin 5 is the complete graph of order five.",
+          "definitions": "Every nonempty vertex subset has a vertex with at most the stated number of neighbors in that subset. This is the elimination criterion on finite graphs.",
+          "hypotheses": "The five vertices are labeled by Fin 5.",
+          "reviewer": "site-review-DnSafZ1pevhy474EQZ72de5joX99HmS-mqZVp1ajMAk",
+          "scope": "Finite simple graphs. Edge sets may overlap in a union.",
+          "source_statement": "The complete graph on five vertices is the union of a forest and a $2$-degenerate graph."
+        },
+        "dependencies": "Mathlib simple graphs, vertex coloring and finite sets.",
+        "domains": "Two graphs on five vertices.",
+        "evidence": {
+          "audit_sha256": "25c6073b745843d4348a97fce991c0f936b90d8fb0751666b631ea93a641d6b7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0476c6db663cc00bea96dfba6c06c45a46742a8782038bff354e814e3a3b9a2b"
+        },
+        "nonvacuity": "Fin 5 fixes five different vertices.",
+        "preparer": "site-publication-81943f9c64fbd6ecbf2441dee4138105a84f0989",
+        "reviewer": "site-review-DnSafZ1pevhy474EQZ72de5joX99HmS-mqZVp1ajMAk",
+        "source_sha256": "b41310e91c79a5e09ab31642fee40785a0faa3bef534b93d2fc85f0c9b560155",
+        "target_digest": "8cd37278bea762200e8aca79caea6fcf5f9cf48dc70ed5e06c8c2e3032f3ca0b"
+      },
+      "source": {
+        "authors": [
+          "R. Klein",
+          "J. Schönheim"
+        ],
+        "locator": "Open Problem Garden 46533, discussion paragraph two, complete graph example",
+        "path": "README.md",
+        "prior_credit": "R. Klein and J. Schönheim explicitly give the complete graph on five vertices as an example in their 1995 paper. The Garden uses it to show sharpness. The degeneracy definition follows @ishaanzee.",
+        "revision": "81943f9c64fbd6ecbf2441dee4138105a84f0989",
+        "sha256": "b41310e91c79a5e09ab31642fee40785a0faa3bef534b93d2fc85f0c9b560155"
+      },
+      "state": "ready",
+      "target_digest": "8cd37278bea762200e8aca79caea6fcf5f9cf48dc70ed5e06c8c2e3032f3ca0b"
     }
   }
 }
