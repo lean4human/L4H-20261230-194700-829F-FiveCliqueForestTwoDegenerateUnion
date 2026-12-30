@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Every complete-graph coloring assigns different colors to its five vertices.",
+      "clause": "size",
+      "conclusion": "The witness is an explicit decomposition of a complete five-vertex graph.",
+      "definitions": "Fin five has five labels, and top adjacency makes all distinct pairs adjacent.",
+      "dependencies": "SimpleGraph excludes every self-loop while retaining all intended distinct pairs in top.",
+      "hypotheses": "There is no free vertex number or additional vertex in the proposed example.",
+      "nonvacuity": "The path through the ordered labels and its complement provide concrete candidates.",
+      "quantifiers": "The two layers are existentially chosen on a fixed five-element vertex type.",
+      "scope_and_credit": "The fixed size matches the example on printed page 203 and the Garden.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first layer need not contain every edge joining consecutive labels in other witnesses.",
+      "clause": "forest",
+      "conclusion": "An actual forest occurs in the decomposition.",
+      "definitions": "The first sparse predicate is the finite forest condition.",
+      "dependencies": "An induced subgraph of a path always has a vertex of degree at most one.",
+      "hypotheses": "Every subset must have internal degree at most one at some vertex.",
+      "nonvacuity": "Taking exactly the four consecutive path edges gives a connected acyclic witness.",
+      "quantifiers": "The first layer is one of two graphs asserted to exist on the five vertices.",
+      "scope_and_credit": "This is the first layer of the independently checked example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The remaining triangle after two deletions attains degree two.",
+      "clause": "second",
+      "conclusion": "The complement of the chosen path satisfies the required degeneracy.",
+      "definitions": "Its sparse predicate expresses the existence of a low-degree deletion order.",
+      "dependencies": "The degree sequence at the five deletions is two, one, two, one and zero.",
+      "hypotheses": "The bound is two and depends on degree in the remaining induced graph.",
+      "nonvacuity": "The exhibited order starts with one and three, leaving the triangle on zero, two and four.",
+      "quantifiers": "The second witness is chosen on the same five vertices.",
+      "scope_and_credit": "The Garden asserts this layer exists, and the deletion order verifies its role directly.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A loop is absent from every simple graph in this equality.",
+      "clause": "complete",
+      "conclusion": "The union equals top, which has every possible unordered pair of distinct vertices.",
+      "definitions": "Supremum of simple graphs gives the relation that either layer contains an edge.",
+      "dependencies": "Equality follows from the explicit partition of possible edges.",
+      "hypotheses": "Both layers live on the full fixed vertex set.",
+      "nonvacuity": "Taking the second layer as the complement of the path covers all ten pairs once.",
+      "quantifiers": "The same chosen witnesses appear on both sides of the union condition.",
+      "scope_and_credit": "The equality is the exact hypothesis needed for the five-color sharpness example.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0476c6db663cc00bea96dfba6c06c45a46742a8782038bff354e814e3a3b9a2b",
+  "repository": "lean4human/L4H-20261230-194700-829F-FiveCliqueForestTwoDegenerateUnion",
+  "reviewer_operation": "site-review-DnSafZ1pevhy474EQZ72de5joX99HmS-mqZVp1ajMAk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second discussion paragraph's sharpness example is covered by the fixed five-vertex type, a concrete forest layer, a two-degenerate complementary layer, and equality of their union with the complete graph.",
+  "source_digest": "b41310e91c79a5e09ab31642fee40785a0faa3bef534b93d2fc85f0c9b560155",
+  "target_id": "proposition"
+}
