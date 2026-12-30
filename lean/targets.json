@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-194700-829F-FiveCliqueForestTwoDegenerateUnion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8cd37278bea762200e8aca79caea6fcf5f9cf48dc70ed5e06c8c2e3032f3ca0b",
+      "source": {
+        "revision": "81943f9c64fbd6ecbf2441dee4138105a84f0989",
+        "path": "README.md",
+        "sha256": "b41310e91c79a5e09ab31642fee40785a0faa3bef534b93d2fc85f0c9b560155",
+        "authors": [
+          "R. Klein",
+          "J. Schönheim"
+        ],
+        "locator": "Open Problem Garden 46533, discussion paragraph two, complete graph example",
+        "prior_credit": "R. Klein and J. Schönheim explicitly give the complete graph on five vertices as an example in their 1995 paper. The Garden uses it to show sharpness. The degeneracy definition follows @ishaanzee."
+      },
+      "reading": {
+        "en": {
+          "statement": "The complete graph on five vertices is the union of a forest and a $2$-degenerate graph.",
+          "title": "Splitting the complete graph on five vertices into a forest and a two-degenerate graph",
+          "value": "This example gives the obstruction to lowering the proposed bound."
+        },
+        "zh": {
+          "statement": "五阶完全图可以表示成一张森林与一张 $2$ 退化图的并。",
+          "title": "把五阶完全图表示成森林和二退化图的并",
+          "value": "这个例子说明为什么不能再降低猜想中的颜色数。"
+        }
+      }
+    }
+  }
 }
